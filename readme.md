@@ -2,4 +2,8 @@
 
 
 ### Table Of  contents
-- [Trouble Shooting Modalities](./deployment.md)
+- [Trouble Shootin-g Modalities](./deployment.md)
+
+
+
+### Basic Trouble Shooting
