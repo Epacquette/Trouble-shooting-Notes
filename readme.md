@@ -2,7 +2,7 @@
 
 
 ### Table Of  contents
-- [Trouble Shootin-g Modalities](./deployment.md)
+- [Trouble Shooting Modalities](./deployment.md)
 
 
 
