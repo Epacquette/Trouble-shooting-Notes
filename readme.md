@@ -3,7 +3,4 @@
 
 ### Table Of  contents
 - [Trouble Shooting Modalities](./deployment.md)
-
-
-
-### Basic Trouble Shooting
+-[ Active Directory Lab](./Active directory.md)
